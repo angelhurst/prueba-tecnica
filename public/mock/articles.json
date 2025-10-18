@@ -5,6 +5,7 @@
     "image": "https://picsum.photos/seed/react/400/300",
     "summary": "Buenas prácticas para comenzar con pruebas unitarias en componentes React."
   },
+
   {
     "id": "2",
     "title": "Patrones de Componentes",
@@ -35,4 +36,5 @@
     "image": "https://picsum.photos/seed/vite/400/300",
     "summary": "Configurando un entorno rápido de desarrollo y pruebas."
   }
+
 ]

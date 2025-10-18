@@ -16,9 +16,9 @@ describe('Article List', () => {
     cy.findByRole('button', { name: /prev/i }).click({ force: true })
 
     // Filtrar
-    cy.findByRole('textbox', { name: /buscar/i }).type('Cypress')
+    cy.findByRole('textbox', { name: /buscar/i }).type('CYPRESS')
     cy.findAllByLabelText('article-card').each(($el) => {
-      cy.wrap($el).contains(/cypress/i)
+      cy.wrap($el).contains(/Cypress/i)
     })
   })
 })

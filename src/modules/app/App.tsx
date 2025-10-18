@@ -19,10 +19,10 @@ export function App() {
   }, [])
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase()
+    const q = query.trim()
     if (!q) return articles
     return articles.filter(
-      (a) => a.title.toLowerCase().includes(q) || a.summary.toLowerCase().includes(q)
+      (a) => a.title.toUpperCase().includes(q) || a.summary.toUpperCase().includes(q)
     )
   }, [articles, query])
 

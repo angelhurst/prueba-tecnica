@@ -7,7 +7,7 @@ export function SearchBar({ value, onChange }: Props) {
   return (
     <div className="searchbar">
       <input
-        placeholder="Buscar artículos"
+        placeholder="Busca"
         value={value}
         onChange={(e) => onChange(e.target.value)}
         aria-label="buscar"

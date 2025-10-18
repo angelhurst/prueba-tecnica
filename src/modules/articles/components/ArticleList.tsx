@@ -24,7 +24,7 @@ export function ArticleList({ items, pageSize = 5 }: Props) {
   return (
     <section>
       {pageItems.length === 0 ? (
-        <p role="status">No hay artículos</p>
+        <p role="status">hay artículos</p>
       ) : (
         <div className="grid">
           {pageItems.map((a) => (
@@ -34,14 +34,14 @@ export function ArticleList({ items, pageSize = 5 }: Props) {
       )}
 
       <nav className="pagination" aria-label="paginacion">
-        <button onClick={() => goTo(page - 1)} disabled={page === 1} aria-label="prev">
-          « Anterior
+        <button onClick={() => goTo(page - 1)} aria-label="prev">
+          Anterior
         </button>
         <span data-testid="page-indicator">
-          Página {page} de {totalPages}
+          Página {page} {totalPages}
         </span>
         <button onClick={() => goTo(page + 1)} disabled={page === totalPages} aria-label="next">
-          Siguiente »
+          Siguiente
         </button>
       </nav>
     </section>
